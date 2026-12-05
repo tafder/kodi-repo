@@ -6,4 +6,7 @@ Holds `repository.miyakawa` and Umbrella 6.8.03.1. That's Umbrella 6.8.03 plus a
 `debrid.it/dl?file=` links, which have no file extension, aren't skipped as "not a video".
 
 To publish a new patched version: put the zip at `zips/<addon id>/<addon id>-<version>.zip`, copy its addon.xml next to it,
-then rebuild addons.xml and addons.xml.md5.
+then run `python build_index.py`.
+
+## Add-ons
+- `plugin.video.miyakawa`: a flat menu (Next Episodes, In-Progress Shows, Unfinished Movies, Search TV, Search Movies) that opens Umbrella's own Trakt lists.
