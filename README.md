@@ -9,4 +9,4 @@ To publish a new patched version: put the zip at `zips/<addon id>/<addon id>-<ve
 then run `python build_index.py`.
 
 ## Add-ons
-- `plugin.video.miyakawa`: a flat menu (Next Episodes, In-Progress Shows, Unfinished Movies, Discover, Search TV, Search Movies) that opens Umbrella's own Trakt lists.
+- `plugin.video.miyakawa` (shown as **VicView**): a flat menu (Next Episodes, In-Progress Shows, Unfinished Movies, Discover, Search TV, Search Movies) that opens Umbrella's own Trakt lists.
