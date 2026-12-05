@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="plugin.video.miyakawa" name="VicView" version="2.1.2" provider-name="Vic">
+<addon id="plugin.video.miyakawa" name="VicView" version="2.1.3" provider-name="Vic">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0"/>
 		<import addon="plugin.video.umbrella"/>
@@ -14,7 +14,7 @@
 		<platform>all</platform>
 		<license>GPL-3.0-or-later</license>
 		<assets>
-			<icon>resources/icon.png</icon>
+			<icon>resources/vicview_icon.png</icon>
 		</assets>
 	</extension>
 </addon>
