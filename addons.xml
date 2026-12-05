@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.miyakawa" name="VicView" version="2.0.4" provider-name="Vic">
+<addon id="plugin.video.miyakawa" name="VicView" version="2.1.0" provider-name="Vic">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0"/>
 		<import addon="plugin.video.umbrella"/>
@@ -8,9 +8,10 @@
 	<extension point="xbmc.python.pluginsource" library="default.py">
 		<provides>video</provides>
 	</extension>
+	<extension point="xbmc.service" library="service.py" start="login"/>
 	<extension point="xbmc.addon.metadata">
 		<summary lang="en_GB">VicView: a home screen for your Trakt lists, played through Umbrella</summary>
-		<description lang="en_GB">Menu across the top (In-Progress Shows, Next Episodes, In-Progress Movies, Search, Discover) with a 2-row poster grid below. Hold OK on a poster for its details. Umbrella finds the sources and plays.</description>
+		<description lang="en_GB">Menu across the top (In-Progress Shows, Next Episodes, In-Progress Movies, Search, Discover) with a 2-row poster grid below. Hold OK on a poster for its details. Opens when Kodi starts (can be turned off in its settings). Umbrella finds the sources and plays.</description>
 		<platform>all</platform>
 		<license>GPL-3.0-or-later</license>
 		<assets>
