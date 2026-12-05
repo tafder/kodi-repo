@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="plugin.video.miyakawa" name="VicView" version="1.0.2" provider-name="Vic">
+<addon id="plugin.video.miyakawa" name="VicView" version="1.0.3" provider-name="Vic">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0"/>
 		<import addon="plugin.video.umbrella"/>
@@ -9,7 +9,7 @@
 	</extension>
 	<extension point="xbmc.addon.metadata">
 		<summary lang="en_GB">VicView: simple Trakt menu for Umbrella</summary>
-		<description lang="en_GB">One flat menu: next episodes, in-progress shows, unfinished movies, discover (Trakt trending, recently released) and search. Umbrella does the sources and playback.</description>
+		<description lang="en_GB">One flat menu: in-progress shows and episodes, next episodes, unfinished movies, search and discover (Trakt trending, recently released). Umbrella does the sources and playback.</description>
 		<platform>all</platform>
 		<license>GPL-3.0-or-later</license>
 		<assets>
