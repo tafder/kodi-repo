@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.miyakawa" name="VicView" version="2.3.1" provider-name="Vic">
+<addon id="plugin.video.miyakawa" name="VicView" version="2.4.0" provider-name="Vic">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0"/>
 		<import addon="plugin.video.umbrella"/>
@@ -20,7 +20,7 @@
 	</extension>
 </addon>
 
-<addon id="plugin.video.umbrella" name="Umbrella" provider-name="Umbrella" version="6.8.04.1">
+<addon id="plugin.video.umbrella" name="Umbrella" provider-name="Umbrella" version="6.8.04.2">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0" />
 		<import addon="script.module.requests" />
